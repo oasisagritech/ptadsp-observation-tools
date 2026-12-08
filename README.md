@@ -6,7 +6,7 @@ A small, offline tool for checking timestamped measurements from instruments or 
 
 ## What PTADSP is and who this is for
 
-PTADSP is the **Precision Transboundary Animal Disease Surveillance Platform**. Surveillance work of that kind depends on readings from sensors, field instruments and simulations arriving on schedule and being trustworthy before anyone draws conclusions from them.
+PTADSP is the project name behind HerdWatch: heat and behaviour monitoring for a livestock group, with a veterinarian reviewing every advisory. It does not detect or diagnose disease. Work of that kind depends on readings from sensors, field instruments and simulations arriving on schedule and being trustworthy before anyone draws conclusions from them.
 
 This repository holds a small, self-contained piece of that work: a checker for those readings. It is for people who collect timestamped measurements and want a quick, repeatable answer to three questions before they use a batch: is the file well formed, which time slots are missing, and how many readings did the source itself flag as suspect. It runs on a laptop with plain Python, needs no network or accounts, and prints a JSON report that a script or a person can read. It checks data quality only; it does not detect or diagnose disease.
 
