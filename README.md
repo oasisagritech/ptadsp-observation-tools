@@ -21,7 +21,7 @@ python observation_qa.py check examples/barn.csv --cadence-seconds 60 --policy m
 
 The report shows two problems a farm would want to know about before trusting the data:
 
-- **pen-2 went quiet for three minutes** (09:05 to 09:07): 12 of 15 minutes, 80% coverage, for both readings. On the node a missing minute resets the 45-minute advisory clock, so a gap like this can delay an alert.
+- **pen-2 went quiet for three minutes** (09:05 to 09:07): 12 of 15 minutes, 80% coverage, for both readings. On the node one missing minute is bridged, but two or more in a row (as here) reset the 45-minute advisory clock, so a gap like this can delay an alert.
 - **pen-1 has one suspect temperature** at 09:09: 47.5 °C in the middle of readings near 32 °C, as when sun falls on the sensor. The node marked it suspect; it still counts toward coverage.
 
 The second command applies a strict policy and exits with 3, listing all three breaches. The pen labels and readings are made up; no farm data is included.
