@@ -90,3 +90,7 @@ Separate rules with commas or repeat `--policy`; each rule may appear once. The 
 ## Contributing and license
 
 Use the [contribution guide](CONTRIBUTING.md) for changes to the contract or tests. The newly authored tools, examples and documentation in this repository are licensed under the [MIT License](LICENSE).
+
+## 3D-printable parts
+
+OpenSCAD source and STL files are in [`hardware/openscad/`](hardware/openscad/). [Turn them in 3D](https://oasisagritech.org/designs/ptadsp/). CAD only: not yet sliced, printed or fit-checked.
