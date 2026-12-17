@@ -9,7 +9,7 @@ import unittest
 SCRIPT = Path(__file__).resolve().parent.parent / "observation_qa.py"
 EXAMPLES = SCRIPT.parent / "examples"
 SERIES_KEYS = {"stream", "metric", "unit", "first_utc", "last_utc", "observed",
-               "expected", "missing", "suspect", "coverage_percent"}
+               "expected", "missing", "suspect", "early_times", "coverage_percent"}
 
 
 def run(*args, cwd=None):

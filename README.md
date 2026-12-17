@@ -84,6 +84,9 @@ python observation_qa.py check examples/light.csv --cadence-seconds 10 --policy 
 | `min-coverage=PERCENT` | `coverage_percent` is below PERCENT (0 to 100). |
 | `max-missing=COUNT` | `missing` slots exceed COUNT. |
 | `max-suspect=COUNT` | `suspect` rows exceed COUNT. |
+| `max-early-times=COUNT` | more than COUNT rows are dated before 1 January 2026 (`early_times`). |
+
+`early_times` catches a node whose clock was lost: a Raspberry Pi that restarts without its real-time clock battery and without network time dates its rows in 1970 or at its last shutdown. Every HerdWatch node in the [parts list](https://oasisagritech.org/products/ptadsp/) has a clock battery (Raspberry Pi RTC battery SC1163 on the Pi 5's BAT connector), and the node collector refuses to log while the clock reads before 2026. Use `--policy max-early-times=0` on node exports.
 
 Separate rules with commas or repeat `--policy`; each rule may appear once. The report gains a `policy` object with the `rules`, a `passed` flag and one `breaches` entry (stream, metric, rule, limit, actual) per failing series and rule. Each breach is also printed to stderr, and the command exits with 3. The sample above exits with 3 because `demo-east` has one suspect row and `demo-west` has 80% coverage. An unknown rule or out-of-range value is a syntax error (exit 2), and an invalid batch still exits with 1, so a CI step can tell a bad file from a quality shortfall. Reports without `--policy` are unchanged.
 

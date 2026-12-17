@@ -20,11 +20,15 @@ class BatchError(ValueError):
 
 
 POLICY_EXIT = 3
+# A node that boots without its real-time clock battery and without network time starts at
+# 1970 or at its last shutdown. Rows dated before this are counted as early_times.
+EARLIEST_CLOCK = datetime(2026, 1, 1, tzinfo=timezone.utc)
 POLICY_RULES = {
     # name: (report field, parser, breached when)
     "min-coverage": ("coverage_percent", float, lambda actual, limit: actual < limit),
     "max-missing": ("missing", int, lambda actual, limit: actual > limit),
     "max-suspect": ("suspect", int, lambda actual, limit: actual > limit),
+    "max-early-times": ("early_times", int, lambda actual, limit: actual > limit),
 }
 
 
@@ -68,6 +72,7 @@ class Series:
     count: int = 0
     suspect: int = 0
     missing_slots: int = 0
+    early: int = 0
 
 
 def unfold(pairs):
@@ -154,6 +159,7 @@ def summarize(path, cadence):
                 bucket.last = moment
             bucket.count += 1
             bucket.suspect += int(row["quality"] == "suspect")
+            bucket.early += int(moment < EARLIEST_CLOCK)
             total += 1
         except BatchError as err:
             raise BatchError(f"line {line}: {err}") from err
@@ -166,7 +172,7 @@ def summarize(path, cadence):
                            first_utc=bucket.first.strftime("%Y-%m-%dT%H:%M:%SZ"),
                            last_utc=bucket.last.strftime("%Y-%m-%dT%H:%M:%SZ"),
                            observed=bucket.count, expected=expected, missing=bucket.missing_slots,
-                           suspect=bucket.suspect, coverage_percent=round(100*bucket.count/expected, 2)))
+                           suspect=bucket.suspect, early_times=bucket.early, coverage_percent=round(100*bucket.count/expected, 2)))
     return dict(format_version=1, cadence_seconds=cadence, rows=total, series=groups)
 
 

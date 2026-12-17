@@ -23,6 +23,17 @@ class ObservationTests(unittest.TestCase):
         self.assertEqual((east["expected"], east["suspect"], east["missing"]), (5, 1, 0))
         self.assertEqual((west["observed"], west["missing"], west["coverage_percent"]), (4, 1, 80))
 
+    def test_times_before_2026_are_counted_as_clock_faults(self):
+        path = self.root / "reset.csv"
+        path.write_text("time_utc,stream,metric,value,unit,quality\n"
+                        "1970-01-01T00:00:00Z,pen-1,temp,30,degC,ok\n"
+                        "1970-01-01T00:01:00Z,pen-1,temp,30,degC,ok\n"
+                        "1970-01-01T00:02:00Z,pen-1,temp,30,degC,ok\n", encoding="utf-8")
+        self.assertEqual(summarize(path, 60)["series"][0]["early_times"], 3)
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+            code = main(["check", str(path), "--cadence-seconds", "60", "--policy", "max-early-times=0"])
+        self.assertEqual(code, POLICY_EXIT)
+
     def test_csv_jsonl_equivalence(self):
         results = []
         for suffix in ("csv", "jsonl"):
