@@ -92,7 +92,7 @@ Separate rules with commas or repeat `--policy`; each rule may appear once. The 
 
 ## Contributing and license
 
-Use the [contribution guide](CONTRIBUTING.md) for changes to the contract or tests. The newly authored tools, examples and documentation in this repository are licensed under the [MIT License](LICENSE). The printable parts in [hardware/openscad/](hardware/openscad/) are licensed under the CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0); see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+Use the [contribution guide](CONTRIBUTING.md) for changes to the contract or tests. The newly authored tools and examples in this repository are licensed under the [MIT License](LICENSE). The documentation (this README and the other written guides) is licensed under Creative Commons Attribution 4.0 (CC BY 4.0); see [LICENSE-DOCS.txt](LICENSE-DOCS.txt). The printable parts in [hardware/openscad/](hardware/openscad/) are licensed under the CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0); see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
 
 ## 3D-printable parts
 
