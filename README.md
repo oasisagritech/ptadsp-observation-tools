@@ -90,6 +90,12 @@ python observation_qa.py check examples/light.csv --cadence-seconds 10 --policy 
 
 Separate rules with commas or repeat `--policy`; each rule may appear once. The report gains a `policy` object with the `rules`, a `passed` flag and one `breaches` entry (stream, metric, rule, limit, actual) per failing series and rule. Each breach is also printed to stderr, and the command exits with 3. The sample above exits with 3 because `demo-east` has one suspect row and `demo-west` has 80% coverage. An unknown rule or out-of-range value is a syntax error (exit 2), and an invalid batch still exits with 1, so a CI step can tell a bad file from a quality shortfall. Reports without `--policy` are unchanged.
 
+## Cite
+
+Haddad H. (2026). HerdWatch v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847295
+
+This DOI always resolves to the latest archived version.
+
 ## Contributing and license
 
 Use the [contribution guide](CONTRIBUTING.md) for changes to the contract or tests. The newly authored tools and examples in this repository are licensed under the [MIT License](LICENSE). The documentation (this README and the other written guides) is licensed under Creative Commons Attribution 4.0 (CC BY 4.0); see [LICENSE-DOCS.txt](LICENSE-DOCS.txt). The printable parts in [hardware/openscad/](hardware/openscad/) are licensed under the CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0); see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
