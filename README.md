@@ -109,3 +109,5 @@ The [`LICENSES/`](LICENSES/) folder and [`REUSE.toml`](REUSE.toml) record which 
 ## 3D-printable parts
 
 OpenSCAD source and STL files are in [`hardware/openscad/`](hardware/openscad/). [Turn them in 3D](https://oasisagritech.org/designs/ptadsp/). CAD only: not yet sliced, printed or fit-checked.
+
+[`okh.toml`](okh.toml) lists where the parts list, build instructions and design files are, in the machine-readable Open Know-How format, so that open hardware search engines and reviewers (for example under DIN SPEC 3105) can find them.

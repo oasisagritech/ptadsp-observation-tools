@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026 Hicham Haddad (Oasis Agritech)
+# SPDX-License-Identifier: CC-BY-4.0
+#
+# Open Know-How (OKH) manifest, format v2.4 from the Internet of Production Alliance
+# (https://github.com/iop-alliance/OpenKnowHow). It lists, in machine-readable form, where the
+# documentation that DIN SPEC 3105-1 and the OSHWA definition ask for lives in this repository,
+# so that open hardware search engines and reviewers can find it.
+
+okhv = "2.4"
+name = "HerdWatch"
+repo = "https://github.com/oasisagritech/ptadsp-observation-tools"
+version = "0.1.0"
+release = "https://doi.org/10.5281/zenodo.24847295"
+license = "MIT AND CERN-OHL-P-2.0 AND CC-BY-4.0"
+licensor = "Hicham Haddad (Oasis Agritech) <info@oasisagritech.org>"
+organization = "Oasis Agritech"
+function = "A barn-mounted node pairs a thermal camera with a depth camera and flags a pen only when heat and behaviour change together for 45 minutes. Designed so that every advisory goes to a veterinarian for review; it does not diagnose. Research design at technology readiness level 2: not yet field-tested."
+documentation-language = "en"
+technology-readiness-level = "OTRL-2"
+documentation-readiness-level = "ODRL-2"
+publication = "https://doi.org/10.5281/zenodo.24847295"
+readme = "README.md"
+contribution-guide = "CONTRIBUTING.md"
+manufacturing-instructions = "hardware/openscad/README.md"
+source = ["hardware/openscad/enclosure.scad"]
+
+[[image]]
+location = "hardware/openscad/preview.png"
+depicts = "Preview of the HerdWatch design"
+
+[[part]]
+name = "hood"
+tsdc = "3DP"
+source = "hardware/openscad/enclosure.scad"
+export = ["hardware/openscad/stl/hood.stl"]
+[part.outer-dimensions]
+width = 162.0
+depth = 43.0
+height = 22.5
+
+[[part]]
+name = "lid"
+tsdc = "3DP"
+source = "hardware/openscad/enclosure.scad"
+export = ["hardware/openscad/stl/lid.stl"]
+[part.outer-dimensions]
+width = 156.0
+depth = 116.0
+height = 3.0
+
+[[part]]
+name = "plate"
+tsdc = "3DP"
+source = "hardware/openscad/enclosure.scad"
+export = ["hardware/openscad/stl/plate.stl"]
+[part.outer-dimensions]
+width = 122.0
+depth = 50.0
+height = 3.0
+
+[[part]]
+name = "shell"
+tsdc = "3DP"
+source = "hardware/openscad/enclosure.scad"
+export = ["hardware/openscad/stl/shell.stl"]
+[part.outer-dimensions]
+width = 156.0
+depth = 116.0
+height = 65.0
+
+[[part]]
+name = "shield"
+tsdc = "3DP"
+source = "hardware/openscad/enclosure.scad"
+export = ["hardware/openscad/stl/shield.stl"]
+[part.outer-dimensions]
+width = 70.0
+depth = 70.0
+height = 10.0
+
+[[software]]
+release = "https://doi.org/10.5281/zenodo.24847295"
+installation-guide = "README.md"
