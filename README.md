@@ -96,9 +96,15 @@ Haddad H. (2026). HerdWatch v0.1.0 [Software]. Oasis Agritech. https://doi.org/1
 
 This DOI always resolves to the latest archived version.
 
+## Use of AI
+
+Much of this repository (code, designs and documentation) was produced with generative AI tools, including Anthropic's Claude, OpenAI Codex and Google Gemini, under the direction of the author. Check anything here before you rely on it. See [AI-USE.md](.github/AI-USE.md) and [how generative AI was used](https://oasisagritech.org/pricing/#ai).
+
 ## Contributing and license
 
 Use the [contribution guide](CONTRIBUTING.md) for changes to the contract or tests. The newly authored tools and examples in this repository are licensed under the [MIT License](LICENSE). The documentation (this README and the other written guides) is licensed under Creative Commons Attribution 4.0 (CC BY 4.0); see [LICENSE-DOCS.txt](LICENSE-DOCS.txt). The printable parts in [hardware/openscad/](hardware/openscad/) are licensed under the CERN Open Hardware Licence Version 2, Permissive (CERN-OHL-P-2.0); see [LICENSE-HARDWARE.txt](LICENSE-HARDWARE.txt).
+
+The [`LICENSES/`](LICENSES/) folder and [`REUSE.toml`](REUSE.toml) record which licence covers each file, in the machine-readable [REUSE](https://reuse.software/) format. Security problems: see [SECURITY.md](.github/SECURITY.md). Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 3D-printable parts
 
