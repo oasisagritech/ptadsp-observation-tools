@@ -1,0 +1,226 @@
+{
+  "note": "Synthetic pen; not a barn. Unchanged collector.py and ptadsp.py (hourly baselines, THI heat label).",
+  "weather": {
+    "mild, switched on at 00:00": [
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.0936849410131853,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.0798056904927134,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.09715475364330327,
+          "sensor_ok": 1.0
+        }
+      }
+    ],
+    "mild, switched on at 12:00": [
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.08882720333102012,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.08535739070090215,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.07009021512838307,
+          "sensor_ok": 1.0
+        }
+      }
+    ],
+    "summer, switched on at 00:00": [
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.09923664122137404,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.07494795281054822,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.09299097848716169,
+          "sensor_ok": 1.0
+        }
+      }
+    ],
+    "summer, switched on at 12:00": [
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.08466342817487855,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.08535739070090215,
+          "sensor_ok": 1.0
+        }
+      },
+      {
+        "advisories_day3": 0,
+        "high": 0,
+        "times": [],
+        "flags_day3": {
+          "thermal": 0.0,
+          "behavior": 0.07147814018043026,
+          "sensor_ok": 1.0
+        }
+      }
+    ]
+  },
+  "switch_on": {
+    "switched on at 00:00": [
+      46,
+      46,
+      46
+    ],
+    "switched on at 12:00": [
+      46,
+      46,
+      46
+    ]
+  },
+  "illness": {
+    "+1.5 \u00b0C, activity -65%": [
+      46,
+      46,
+      46
+    ],
+    "+1.0 \u00b0C, activity -50%": [
+      null,
+      null,
+      null
+    ],
+    "+0.5 \u00b0C, activity -30%": [
+      null,
+      null,
+      null
+    ]
+  },
+  "i2c": {
+    "0.0% of frames": {
+      "minutes_to_advisory": [
+        46,
+        46,
+        46
+      ],
+      "sensor_ok_share": 1.0
+    },
+    "0.1% of frames": {
+      "minutes_to_advisory": [
+        72,
+        57,
+        46
+      ],
+      "sensor_ok_share": 1.0
+    },
+    "0.5% of frames": {
+      "minutes_to_advisory": [
+        73,
+        96,
+        46
+      ],
+      "sensor_ok_share": 1.0
+    },
+    "2.0% of frames": {
+      "minutes_to_advisory": [
+        46,
+        46,
+        46
+      ],
+      "sensor_ok_share": 1.0
+    }
+  },
+  "timing": {
+    "instant reads": {
+      "logged_minutes": 360,
+      "real_minutes": 360.0,
+      "logged_minutes_per_real_hour": 60.0,
+      "lag_after_one_day_h": 0.0,
+      "real_minutes_for_45_logged": 45.0
+    },
+    "MLX90640 frame 0.1 s": {
+      "logged_minutes": 360,
+      "real_minutes": 360.0,
+      "logged_minutes_per_real_hour": 60.0,
+      "lag_after_one_day_h": -0.0,
+      "real_minutes_for_45_logged": 45.0
+    },
+    "MLX90640 frame 0.5 s": {
+      "logged_minutes": 360,
+      "real_minutes": 360.0,
+      "logged_minutes_per_real_hour": 60.0,
+      "lag_after_one_day_h": -0.0,
+      "real_minutes_for_45_logged": 45.0
+    },
+    "MLX90640 frame 1.0 s": {
+      "logged_minutes": 360,
+      "real_minutes": 360.0,
+      "logged_minutes_per_real_hour": 60.0,
+      "lag_after_one_day_h": -0.0,
+      "real_minutes_for_45_logged": 45.0
+    }
+  }
+}

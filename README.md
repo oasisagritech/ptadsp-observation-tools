@@ -106,6 +106,16 @@ Use the [contribution guide](CONTRIBUTING.md) for changes to the contract or tes
 
 The [`LICENSES/`](LICENSES/) folder and [`REUSE.toml`](REUSE.toml) record which licence covers each file, in the machine-readable [REUSE](https://reuse.software/) format. Security problems: see [SECURITY.md](.github/SECURITY.md). Contributions: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Bench, field node and simulator
+
+The same code as the [HerdWatch build kit](https://oasisagritech.org/products/ptadsp/), kept here so it can be read, tested and cited:
+
+- [`software/bench/`](software/bench/): desktop replay bench and its rules.
+- [`software/node/`](software/node/): collector service for a Raspberry Pi field node, installer and tests.
+- [`software/sim/`](software/sim/): a virtual pen that runs the node and bench code on stand-in sensors.
+
+The hardware has not been built. Every result so far comes from recorded or simulated data.
+
 ## 3D-printable parts
 
 OpenSCAD source and STL files are in [`hardware/openscad/`](hardware/openscad/). [Turn them in 3D](https://oasisagritech.org/designs/ptadsp/). CAD only: not yet sliced, printed or fit-checked.
