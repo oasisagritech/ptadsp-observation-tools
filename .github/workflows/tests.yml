@@ -16,6 +16,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       # the bench has a Tk window test, which needs a virtual display
       - run: xvfb-run -a python -m unittest discover -s software/bench -v
+      - run: python -m pip install numpy  # the node tests simulate camera frames
       - run: python -m unittest discover -s software/node -v
       - run: python observation_qa.py check examples/light.csv --cadence-seconds 10
       - run: python observation_qa.py check examples/barn.csv --cadence-seconds 60
