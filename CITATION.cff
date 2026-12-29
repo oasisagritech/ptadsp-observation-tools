@@ -2,7 +2,7 @@
 cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
-title: 'HerdWatch (PTADSP Observation Tools)'
+title: HerdWatch (PTADSP Observation Tools)
 abstract: HerdWatch is an open, offline barn node that combines thermal imaging with movement records
   to flag possible heat stress in dairy animals. This repository holds the observation tools that validate
   sensor records and measure time-series coverage. It is a research prototype; field accuracy has not
@@ -12,7 +12,7 @@ authors:
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/ptadsp-observation-tools
 url: https://oasisagritech.org/products/ptadsp/

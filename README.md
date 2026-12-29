@@ -1,5 +1,7 @@
 # HerdWatch (PTADSP Observation Tools)
 
+**Parts specified (TRL 2)** · software bench works, hardware not yet built. This is the stage shown on [oasisagritech.org](https://oasisagritech.org/products/ptadsp/).
+
 Observation QA is the checker inside this repository.
 
 A small, offline tool for checking timestamped measurements from instruments or simulators. Give it a CSV or JSONL batch and its expected sampling cadence. It validates the records and reports completeness and quality flags for each stream and metric.
@@ -92,7 +94,7 @@ Separate rules with commas or repeat `--policy`; each rule may appear once. The 
 
 ## Cite
 
-Haddad H. (2026). HerdWatch v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847295
+Haddad H. (2026). HerdWatch v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.24847295
 
 This DOI always resolves to the latest archived version.
 
